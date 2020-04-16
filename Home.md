@@ -5,6 +5,7 @@
 * Create a Github repository 
 * Make a first wiki post
 * Post the URL of the repository to Gameof5
+* Download software (RPG Maker MV)
 
 ### Summary:
-Today I was able to successfully create a Github repository and publicize the URL on Gameof5. I also downloaded the software I will use for the creation of my product (RPG Maker MV).
+My project is an RPG adventure video-game with pixel-style graphics. The user will progress through centuries of history and years into the future (1700s, 1800s, 1900s, 2000s, 2050s, and 2100s) as they adventure through scenic maps with historical accuracy to that time-zone.
