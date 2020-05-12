@@ -10,5 +10,6 @@
   * Currently is not interactable
   * Currently static (does not move) but I plan to animate the sprite
   * Began testing with a program to make the character's name dependent on interaction with NPC
+* [Javascript Progress Update](https://github.com/tstennett/CodingUnit3/tree/master/03.05.20%20Progress/js)
 
 
