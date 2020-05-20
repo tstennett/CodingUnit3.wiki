@@ -5,7 +5,7 @@
     * Ensures a time-travel theme
 * Mobilize character (allow it to move with arrow keys)
 * Begin creation of the 1700s level (find tilesets and begin working on map layout)
-### Images of progress:
+### Images of Progress:
 
 * [Inside House (1700s)](https://github.com/tstennett/CodingUnit3/blob/master/28:04:20%20Progress/1700s%20Inside%20(28:04:20).png)
   * This is the general framework of the interior of the user's house
