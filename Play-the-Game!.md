@@ -4,7 +4,7 @@
 
 In order to download the game on a Mac, please download the Time Dash file located in the following Google Drive:
 
-[Google Drive Access Link](https://drive.google.com/drive/folders/1sVFKnlXFKTDhDpaLEKFCxX8glvYgjsnT?usp=sharing)
+[Google Drive Access Link](https://drive.google.com/drive/folders/11zhjhp09rnFLAMfXQXxHWpEZ61H1teU0?usp=sharing)
 
 **Game Requirements:**
 * At least 900MB of memory available
