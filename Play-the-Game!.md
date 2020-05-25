@@ -1,4 +1,4 @@
-# The First Released Version of Time Dash 
+# Time Dash Version 0.2
 
 ## Access the Game (Mac Version):
 
