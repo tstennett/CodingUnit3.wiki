@@ -1,6 +1,6 @@
 # The First Released Version of Time Dash 
 
-### Access the Game (Mac Version):
+## Access the Game (Mac Version):
 
 In order to download the game, please download the Time Dash file located in the following Google Drive:
 
@@ -15,7 +15,7 @@ In order to download the game, please download the Time Dash file located in the
 3) Opening the ZIP file will then cause it to expand into an accessible file.
 4) Open the newly expanded file called "Time Dash" and click on the "Game" app to begin your adventure!
 
-### Access the Game (Windows Version):
+## Access the Game (Windows Version):
 
 In order to download the game, please download the Time Dash file located in the following Google Drive:
 
