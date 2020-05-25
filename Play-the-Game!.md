@@ -2,7 +2,7 @@
 
 ## Access the Game (Mac Version):
 
-In order to download the game, please download the Time Dash file located in the following Google Drive:
+In order to download the game on a Mac, please download the Time Dash file located in the following Google Drive:
 
 [Google Drive Access Link](https://drive.google.com/drive/folders/1sVFKnlXFKTDhDpaLEKFCxX8glvYgjsnT?usp=sharing)
 
@@ -17,7 +17,7 @@ In order to download the game, please download the Time Dash file located in the
 
 ## Access the Game (Windows Version):
 
-In order to download the game, please download the Time Dash file located in the following Google Drive:
+In order to download the game on Windows, please download the Time Dash file located in the following Google Drive:
 
 [Google Drive Access Link](https://drive.google.com/drive/folders/1YT-7RP0QnZoCpXPYuxJvW__HH-epNhUV?usp=sharing)
 
@@ -31,3 +31,4 @@ In order to download the game, please download the Time Dash file located in the
 4) A prompt should open with the buttons "Extract All", "Run", and "Cancel". Click "Extract All".
 4) Open the newly expanded file that should have the name "Time Dash" plus various numbers, open the next folder named "Time Dash", then open Game (Type: Application) to begin your adventure!
 
+## Access the Javascript:
