@@ -20,4 +20,4 @@ Similar to the previous level, the user must collect an item in order to advance
 
 The user must leave their house and navigate down to the docks by going South. The user can then enter a boat which can allow them to ride across the water. By going further south, the user encounters a rock maze. In order to pass this maze, the user must navigate through the rocks (Go to the left once the user enters the maze, and then follow the path downwards. When the user encounters a three-way split in the path, take a right and follow the path) to find an island with an old lady on it. If the user presses "Enter" when in front of the lady, she will thank the user and give him the quest item, "Lost Granny's Pendant". The user can then navigate back to their house, and press "Enter" on the bed to see the "The End" screen.
 
-### There are more updates coming in the future!
+### The game is still in progress as a passion project, and there are more updates coming in the future!
