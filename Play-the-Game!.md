@@ -32,3 +32,15 @@ In order to download the game on Windows, please download the Time Dash file loc
 4) Open the newly expanded file that should have the name "Time Dash" plus various numbers, open the next folder named "Time Dash", then open Game (Type: Application) to begin your adventure!
 
 ## Access the Javascript:
+
+In order to inspect the Javascript used to operate the game, one can follow the following procedures:
+
+**Mac:**
+
+[Use the Github Link](https://github.com/tstennett/CodingUnit3/tree/master/Final%20Javascript%20Push)
+
+**Windows:**
+
+[Use the Github Link](https://github.com/tstennett/CodingUnit3/tree/master/Final%20Javascript%20Push)
+
+Alternatively, Windows users can navigate to the "www" folder inside their Time Dash folder, and can find the Javascript files inside the "js" folder.
