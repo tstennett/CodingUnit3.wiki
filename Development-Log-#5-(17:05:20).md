@@ -12,3 +12,4 @@
     * When the player presses "Enter" (keycode = 13), they walk into the horse and essentially become the horse
       * They move way faster
       * Press "Enter" again to dismount, leaving the horse static where the player let it
+  * NPC is also set next to the vehicle that the user can interact with by pressing "Enter", who just had a dialogue box saying the user can ride the horse.
