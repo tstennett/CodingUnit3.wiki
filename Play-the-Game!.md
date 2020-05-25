@@ -13,5 +13,5 @@ In order to download the game, please download the Time Dash file located in the
 1) The file will first compress into a ZIP file on your Google Drive.
 2) The ZIP file will then be download on to your computer.
 3) Opening the ZIP file will then cause it to expand into an accessible file.
-4) Open the file and open "Game" to begin your adventure!
+4) Open the newly expanded file called "Time Dash" and click on the "Game" app to begin your adventure!
 
