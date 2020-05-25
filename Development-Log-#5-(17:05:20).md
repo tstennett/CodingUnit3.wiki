@@ -7,6 +7,8 @@
     * Had to graphically design them (Photoshop)
   * I also created an "if" and "else" statement on the bed progression system 
     * I made a global variable called "howmanyitems", which increased by 1 when the user found an objective. The "if" statement would check if the "howmanyitems" variable was >= 2, which was the number of objectives scattered on the first stage.
+       * If the variable was >= 2, instead of having the bed state to "Come back later", the user would be prompted to go to the next level
+         * The progression to the next level is simply fading to black then fading out of black while having the location (x and y values) of the player moving to the other level.
 * Created a vehicle to better move around the levels and to engage the audience more
   * There is an event which is textured as a horse
     * When the player presses "Enter" (keycode = 13), they walk into the horse and essentially become the horse
